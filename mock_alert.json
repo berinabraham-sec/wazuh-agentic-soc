@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-28T10:00:00.000Z",
+  "rule": {
+    "id": "12345",
+    "name": "Critical CVE Detected - CVE-2026-1234",
+    "description": "A critical vulnerability was detected on the system that requires immediate patching.",
+    "severity": "12"
+  },
+  "agent": {
+    "id": "001",
+    "name": "ubuntu-server-01"
+  },
+  "data": {
+    "cve": "CVE-2026-1234",
+    "cvss": 9.8,
+    "package": "openssl",
+    "version": "3.0.2",
+    "status": "PENDING",
+    "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-1234"
+  }
+}
