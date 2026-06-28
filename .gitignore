@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# Environment files
+.env
+.env.local
+
+# Generated files
+reports/
+logs/
+scripts/*.sh
+investigations/
+*.log
+*.db
+*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE files
+.vscode/
+.idea/
+*.iml
